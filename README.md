@@ -281,6 +281,21 @@ Files associated with future phases can be added as implementation progresses. T
   <b>LoRa Module</b> · <b>ESP32</b> · <b>RSSI Monitoring Display</b>
 </p>
 
+## Data Sources
+
+For training and validating our prediction model, we plan to use:
+
+- Rainfall data from the India Meteorological Department (IMD) archives, 
+  to study rainfall thresholds that typically precede landslides in Kerala
+- The 2018 Kerala monsoon landslide inventory (4,728 recorded landslides, 
+  CC BY 4.0), to understand where landslides actually occurred and under 
+  what conditions
+
+Since our own sensors measure soil movement and moisture directly, our 
+main training data will come from our own soil-slope model. These public 
+sources are mainly used to validate our thresholds and understand where 
+landslides have actually occurred in Kerala.
+
 ## Future Improvements
 
 - Complete sensor integration.
