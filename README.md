@@ -1,5 +1,11 @@
 # LoRa-Based Distributed Landslide Early Warning System
 
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![LoRa](https://img.shields.io/badge/LoRa-6A1B9A?style=flat)
+
 A distributed landslide monitoring and early warning system designed to collect environmental and ground-movement data from multiple sensor nodes and transmit it wirelessly using LoRa. The project aims to identify potential slope instability and generate early warnings through real-time sensor monitoring and data analysis.
 
 The system uses ESP32 microcontrollers and RA-02 SX1278 LoRa modules to establish long-range wireless communication between remote monitoring nodes and a central receiver. A miniature soil-slope model will be developed to simulate landslide conditions and evaluate the proposed system.
